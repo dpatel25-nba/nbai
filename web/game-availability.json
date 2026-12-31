@@ -1,1258 +1,41 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T18:07:23.299886+00:00",
-  "rosterObservedAt": "2026-12-31T18:07:21.322892+00:00",
-  "injuryObservedAt": "2026-12-31T18:07:23.064025+00:00",
-  "providerUpdatedAt": "2026-12-31T18:07:12Z",
-  "validUntil": "2027-01-01T00:07:21.322892+00:00",
+  "generatedAt": "2026-12-31T23:53:03.537320+00:00",
+  "rosterObservedAt": "2026-12-31T23:53:01.157803+00:00",
+  "injuryObservedAt": "2026-12-31T23:53:02.682404+00:00",
+  "providerUpdatedAt": "2026-12-31T23:52:59Z",
+  "validUntil": "2027-01-01T05:53:01.157803+00:00",
   "source": "ESPN current rosters and injury feed",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
   "sourceHashes": {
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/rosters.parquet": "ebf0a834d8cab398d87c42483ce4db489ff8dce195fe632a44a5a68286eb8e0c",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/roster-reconciliation.json": "28d84ceb5f8134e76893faabfe0867dad3184680ef7c7504c33871cff4c93b3c",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/schedule_2027-01-01.json": "f64cc98efcd3a9edd41585fa73fc4c0343483251d44719664ddcc050c99fd65d",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_ATL.json": "bcb600f8e1e89a54ee5f8dc5c6f656b805e7ad5ee061fb017e66e18ceaf88efa",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_SAS.json": "815584d4667d3c9c2a29ea2a37d997e0704939a9ef2178dd0a11ff2524d83b69",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_OKC.json": "c938e22e6011431645e2ac9996086dcc6a21168121b6d92900bd7ce5b6d51ed9",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/schedule_2026-12-31.json": "144adec0d212c3ac63b5e141734dd0ec095900b4bcccb053aaa38b0ddf0cb593",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_MIA.json": "29139811b31ab554c3f659d4951330348dc1c8e769ab8f83c96d39dc49f4383d",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_UTA.json": "0a438e27be8cce0641aeef63865e8964b9d3efd363fde3c12505e20fe0d5b02e",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/injuries.json": "841ea51e146341ba1ce5d845e6ebb438f158cfad12c2ae4044a5815882f1cd37",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_CLE.json": "22800c282de64ef493cc90fe936902d385b7d477a2bdeba880017fbfa89e3aee",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_MIN.json": "2e422e778071d1e0cb551b329cf6ad071f336c8b71aee02c05cab200a8edeb85",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_PHX.json": "b8322cd2e79f52eebd8410740d38b6f123a8660e8cd141e09f6f0de996e34d8e",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_BKN.json": "0e97d1c705fbd0ca36433c30749214030bb6e7db0a76199e84a89e5b22f54f30",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_IND.json": "c6420f965555617df4d4a91f422dd826a2c74c9fed5f69f677af6edd057e07c4",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_SAC.json": "c332e64630c0d5a4dd7d931011f8c9790f5cc2165e6e60a8f517e2e744465568",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_NOP.json": "6bed208323505879d6f8d59fccf20d5f7c16c714d92d863f74f76d693717e451",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_ORL.json": "e20d8d5db937390823d6c0c682a83bcd7ae79d737876190632b967b0c3a918dd",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_TOR.json": "536640b505464064a9b5ee6025ed2d2f913482ea29c46b27e7b43d877ab3362a",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_NYK.json": "c768d7dce7c491f6de6a97f6e4917b086caa3e39186337aeb7ec6176839d666a",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_DEN.json": "9795f4e254d59fbf8b94a5281743ca14c8cb44ebcc4095be259aee905422bd6d",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_LAC.json": "0e7797f5ff0c58a979d70fe9b517abfd4d3d4405bb0f848ac7077f68d0a12472",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_DAL.json": "f779d15e403aaddf10733853f21f83af521d197e7bc37878f60a6037b1c0ae54",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_WAS.json": "20a8f24114d8789a2c887d0d1334c5b9ac32a615a6347fa734b3a13cca0aedb8",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_PHI.json": "49a9bb281d2945552b358e2e37219d02137633ba349c27df96dea8c58d78acff",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_LAL.json": "7b2ec5751d79d8e6e414d5028169682167e0bc97361fcfdd57b9dea24b307daf",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_MIL.json": "9a10d6ef04a276f6ba6f18631ccfa91ce1dc0a0dcdd51fcbe67818de22ed5fe3",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_DET.json": "e05cfbfdb82f7e14a5b5928cf5a624fc220cacdb166ecc363925bbf307959e8f",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_BOS.json": "27f6f860ae52fa2e2e6caef85e95c326998e553c4ed47a6f91d9e6fa675ae183",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_HOU.json": "4a052bd83180eb9314160d043b1af45df073a9c83eda188bb82f883af010c5d3",
-    "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/raw/roster_reconciliation/canonical-roster.json": "41312eacc954fc45e6b0479a8bd1b1e696e1a33e70434fd97a1e92ed00d97839"
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/rosters.parquet": "210d0324b330d21558bb3f94b4f54531a09e3b606dd9088328003771516afd2c",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/roster-reconciliation.json": "e7f96ca33b256de81e4e57b045814d5492fd945eb6984b2949cc9fea4c42af3d",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/schedule_2027-01-01.json": "d60e8ed2b01d3ce655c7139c6393a8c35b71a74fc3d64ef1ab9d65602d039bba",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_SAS.json": "65e441f042d8420c6134969611133e9e0b0e3b226a03184f64e4a483f5b549d0",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_OKC.json": "59e786495b1ad0af7638175b428c0456da2f705fae162cededfacd0bd3a3597a",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/schedule_2026-12-31.json": "06b661f76f99666ed41b078cf180181ed84e28b87caf3a60e5bb0afe7adf0b44",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_MIA.json": "63ebef915a15e82de74dbb7084dcc76f4f9e416a709ff13b9f2926bdf478c7b8",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_UTA.json": "5f6db1612d96a38b599a59be9a38838962a83ebaf1c6c659aa76847c48a3784a",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/injuries.json": "3ce1037bcc2ed4dd391adc61e4d5f587e033ae6355c1778d5e075dd76e619671",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_PHX.json": "b6381d6162b22784c8957252941ae41c1f4398550807cb39805d2b1508e66551",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_NOP.json": "51c7cc18d9260e0609354877a8abd7e3497331b6636ff18f0954d00f81d3c2e5",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_ORL.json": "b7c30f961e3d2673ee11d46ee651c0394d7587ab1fc3538856f07109ac994413",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_TOR.json": "eb5c170a4df2f6ac272655f92d0204205a3c56d3d1266c688a3e3e237e006ee5",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_NYK.json": "d5c01961228fa2dc2fc448f42fda0ece4a61ff183662841d5d9547f7e6a36876",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_LAC.json": "38af987ee32ac68ac2aa9e5f360e90e4753a96d34e880f28dbeeba42c89d3ca9",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_DAL.json": "202bf47bfb9b94d384e96755534ee064f1231078b43d07e5636c26e200c1fa13",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_WAS.json": "29ab164da758d14301367600576d77c2ffe6d1ee0d4240800674b4ca41a1b160",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_PHI.json": "30e8454c11d02e45778bb251e39e33c2117facea792e605dfc1e0b6d4fb6615d",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_LAL.json": "a9864f29e3349098fc7b56abe6a49494afce97cf64271710b284b035845f4ac8",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_MIL.json": "62213a55f02f4baf54cfd5b57ba85e9b439d19ae3555f55f5338896702e9aef7",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_DET.json": "a181956d299b937a363654bbaa06313409a49cdba640709f676c628f6105d90a",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_BOS.json": "1521b40c0b245799f5615c59983691b812ca84b916f4b852df00fb6994258b21",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_HOU.json": "20f356b92b13430df8fe1bca74657599ecc45b2f803fbf566898a925800fa5da",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_reconciliation/canonical-roster.json": "41312eacc954fc45e6b0479a8bd1b1e696e1a33e70434fd97a1e92ed00d97839",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_reconciliation/MIL.html": "13828287df236748cf9d174cc268aaccad6f7fed9ba00f0ecef5889d16b0ff1a",
+    "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/raw/roster_reconciliation/MIL.receipt.json": "c28ae1f1eebeb45ade0a3de2f33f31e97ba4fe7e558daffdb7ee9ea3313f604c"
   },
   "events": [
-    {
-      "eventId": "401910227",
-      "home": "ATL",
-      "away": "MIL",
-      "startsAt": "2026-12-31T20:00:00+00:00",
-      "season": "2026-27",
-      "holdReason": "Current roster reconciliation needs review",
-      "players": [
-        {
-          "id": 1629638,
-          "name": "Nickeil Alexander-Walker",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630700,
-          "name": "Dyson Daniels",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642484,
-          "name": "RayJ Dennis",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629652,
-          "name": "Luguentz Dort",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643544,
-          "name": "Zuby Ejiofor",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1627827,
-          "name": "Dorian Finney-Smith",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643412,
-          "name": "Kingston Flemings",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631243,
-          "name": "Mouhamed Gueye",
-          "team": "ATL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1630552,
-          "name": "Jalen Johnson",
-          "team": "ATL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1630557,
-          "name": "Corey Kispert",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629111,
-          "name": "Jock Landale",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 203468,
-          "name": "CJ McCollum",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642854,
-          "name": "Asa Newell",
-          "team": "ATL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1630168,
-          "name": "Onyeka Okongwu",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643539,
-          "name": "Henri Veesaar",
-          "team": "ATL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1630598,
-          "name": "Aaron Wiggins",
-          "team": "ATL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1630592,
-          "name": "Jalen Wilson",
-          "team": "ATL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643417,
-          "name": "Nate Ament",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643415,
-          "name": "Brayden Burries",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631172,
-          "name": "Ousmane Dieng",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631260,
-          "name": "AJ Green",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629639,
-          "name": "Tyler Herro",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642857,
-          "name": "Kasparas Jakucionis",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631170,
-          "name": "Jaime Jaquez Jr.",
-          "team": "MIL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642880,
-          "name": "Kam Jones",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1628398,
-          "name": "Kyle Kuzma",
-          "team": "MIL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1627747,
-          "name": "Caris LeVert",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642881,
-          "name": "Bogoljub Markovic",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631250,
-          "name": "Pete Nance",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631157,
-          "name": "Ryan Rollins",
-          "team": "MIL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642504,
-          "name": "Cormac Ryan",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630579,
-          "name": "Jericho Sims",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1626167,
-          "name": "Myles Turner",
-          "team": "MIL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642276,
-          "name": "Kel'el Ware",
-          "team": "MIL",
-          "status": "Not listed",
-          "out": false
-        }
-      ]
-    },
-    {
-      "eventId": "401910228",
-      "home": "CLE",
-      "away": "LAC",
-      "startsAt": "2026-12-31T20:00:00+00:00",
-      "season": "2026-27",
-      "holdReason": "Current roster reconciliation needs review",
-      "players": [
-        {
-          "id": 1628386,
-          "name": "Jarrett Allen",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1628418,
-          "name": "Thomas Bryant",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631215,
-          "name": "Khalifa Diop",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 201935,
-          "name": "James Harden",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1626209,
-          "name": "Mario Hezonja",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630241,
-          "name": "Sam Merrill",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1628378,
-          "name": "Donovan Mitchell",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630596,
-          "name": "Evan Mobley",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641854,
-          "name": "Craig Porter Jr.",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642878,
-          "name": "Tyrese Proctor",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643509,
-          "name": "Meleek Thomas",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641772,
-          "name": "Nae'Qwan Tomlin",
-          "team": "CLE",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642281,
-          "name": "Jaylon Tyson",
-          "team": "CLE",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1643640,
-          "name": "Ernest Udeh Jr.",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631212,
-          "name": "Peyton Watson",
-          "team": "CLE",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 203078,
-          "name": "Bradley Beal",
-          "team": "LAC",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642353,
-          "name": "Cam Christie",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641711,
-          "name": "Gradey Dick",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629636,
-          "name": "Darius Garland",
-          "team": "LAC",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 203932,
-          "name": "Aaron Gordon",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1627742,
-          "name": "Brandon Ingram",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630543,
-          "name": "Isaiah Jackson",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 201572,
-          "name": "Brook Lopez",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643568,
-          "name": "Nick Martinelli",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642394,
-          "name": "Baba Miller",
-          "team": "LAC",
-          "status": "Day-To-Day",
-          "out": false
-        },
-        {
-          "id": 1641757,
-          "name": "Jordan Miller",
-          "team": "LAC",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642949,
-          "name": "Yanic Konan Niederhauser",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630192,
-          "name": "Zeke Nnaji",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629618,
-          "name": "Jalen Pickett",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642920,
-          "name": "Kobe Sanders",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629622,
-          "name": "Max Strus",
-          "team": "LAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643413,
-          "name": "Keaton Wagler",
-          "team": "LAC",
-          "status": "Day-To-Day",
-          "out": false
-        }
-      ]
-    },
-    {
-      "eventId": "401910229",
-      "home": "IND",
-      "away": "ORL",
-      "startsAt": "2026-12-31T20:00:00+00:00",
-      "season": "2026-27",
-      "holdReason": "Current roster reconciliation needs review",
-      "players": [
-        {
-          "id": 1641738,
-          "name": "Kobe Brown",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642277,
-          "name": "Johnny Furphy",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630169,
-          "name": "Tyrese Haliburton",
-          "team": "IND",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1630643,
-          "name": "Jay Huff",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631245,
-          "name": "Quenton Jackson",
-          "team": "IND",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 204456,
-          "name": "T.J. McConnell",
-          "team": "IND",
-          "status": "Day-To-Day",
-          "out": false
-        },
-        {
-          "id": 1626204,
-          "name": "Larry Nance Jr.",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629614,
-          "name": "Andrew Nembhard",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630174,
-          "name": "Aaron Nesmith",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1626162,
-          "name": "Kelly Oubre Jr.",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641767,
-          "name": "Ben Sheppard",
-          "team": "IND",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1627783,
-          "name": "Pascal Siakam",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641771,
-          "name": "Jalen Slawson",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643552,
-          "name": "Braden Smith",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630167,
-          "name": "Obi Toppin",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641716,
-          "name": "Jarace Walker",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1627826,
-          "name": "Ivica Zubac",
-          "team": "IND",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631094,
-          "name": "Paolo Banchero",
-          "team": "ORL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1630217,
-          "name": "Desmond Bane",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629048,
-          "name": "Goga Bitadze",
-          "team": "ORL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1641710,
-          "name": "Anthony Black",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631288,
-          "name": "Jamal Cain",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1628975,
-          "name": "Jevon Carter",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1628976,
-          "name": "Wendell Carter Jr.",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630658,
-          "name": "Colin Castleton",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641783,
-          "name": "Tristan da Silva",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1628371,
-          "name": "Jonathan Isaac",
-          "team": "ORL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1631457,
-          "name": "Alex Morales",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643593,
-          "name": "Izaiyah Nelson",
-          "team": "ORL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642869,
-          "name": "Noah Penda",
-          "team": "ORL",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642859,
-          "name": "Jase Richardson",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630591,
-          "name": "Jalen Suggs",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 202696,
-          "name": "Nikola Vucevic",
-          "team": "ORL",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630532,
-          "name": "Franz Wagner",
-          "team": "ORL",
-          "status": "Out",
-          "out": true
-        }
-      ]
-    },
-    {
-      "eventId": "401910230",
-      "home": "MIN",
-      "away": "DEN",
-      "startsAt": "2026-12-31T21:00:00+00:00",
-      "season": "2026-27",
-      "holdReason": "Current roster reconciliation needs review",
-      "players": [
-        {
-          "id": 1628963,
-          "name": "Marvin Bagley III",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631128,
-          "name": "Christian Braun",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642350,
-          "name": "Trevon Brazile",
-          "team": "DEN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1643813,
-          "name": "Alpha Diallo",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1627739,
-          "name": "Kris Dunn",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629060,
-          "name": "Rui Hachimura",
-          "team": "DEN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1641747,
-          "name": "DaRon Holmes II",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643624,
-          "name": "Bryce Hopkins",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629661,
-          "name": "Cameron Johnson",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 203999,
-          "name": "Nikola Jokic",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642461,
-          "name": "Spencer Jones",
-          "team": "DEN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1626145,
-          "name": "Tyus Jones",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1627884,
-          "name": "Derrick Jones Jr.",
-          "team": "DEN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1627750,
-          "name": "Jamal Murray",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642948,
-          "name": "Ryan Nembhard",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631124,
-          "name": "Julian Strawther",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641715,
-          "name": "Cam Whitmore",
-          "team": "DEN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630163,
-          "name": "LaMelo Ball",
-          "team": "MIN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642866,
-          "name": "Joan Beringer",
-          "team": "MIN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1641740,
-          "name": "Jaylen Clark",
-          "team": "MIN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1628978,
-          "name": "Donte DiVincenzo",
-          "team": "MIN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630245,
-          "name": "Ayo Dosunmu",
-          "team": "MIN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630162,
-          "name": "Anthony Edwards",
-          "team": "MIN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642912,
-          "name": "Isaiah Evans",
-          "team": "MIN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 203497,
-          "name": "Rudy Gobert",
-          "team": "MIN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630538,
-          "name": "Bones Hyland",
-          "team": "MIN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1630228,
-          "name": "Jonathan Kuminga",
-          "team": "MIN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1626168,
-          "name": "Trey Lyles",
-          "team": "MIN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630183,
-          "name": "Jaden McDaniels",
-          "team": "MIN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642389,
-          "name": "Zyon Pullin",
-          "team": "MIN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630545,
-          "name": "Terrence Shannon Jr.",
-          "team": "MIN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642262,
-          "name": "Cody Williams",
-          "team": "MIN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642911,
-          "name": "Rocco Zikarsky",
-          "team": "MIN",
-          "status": "Not listed",
-          "out": false
-        }
-      ]
-    },
-    {
-      "eventId": "401910231",
-      "home": "SAC",
-      "away": "BKN",
-      "startsAt": "2026-12-31T23:00:00+00:00",
-      "season": "2026-27",
-      "holdReason": "Current roster reconciliation needs review",
-      "players": [
-        {
-          "id": 1643548,
-          "name": "Tyler Bilodeau",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643414,
-          "name": "Mikel Brown Jr.",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641730,
-          "name": "Noah Clowney",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642856,
-          "name": "Egor Demin",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631165,
-          "name": "Keon Ellis",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643538,
-          "name": "Joshua Jefferson",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643052,
-          "name": "Chaney Johnson",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631169,
-          "name": "Josh Minott",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630530,
-          "name": "Trey Murphy III",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641761,
-          "name": "Grant Nelson",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629673,
-          "name": "Jordan Poole",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642962,
-          "name": "Drake Powell",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 203944,
-          "name": "Julius Randle",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642879,
-          "name": "Ben Saraf",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630549,
-          "name": "Day'Ron Sharpe",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642849,
-          "name": "Nolan Traore",
-          "team": "BKN",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1629021,
-          "name": "Moritz Wagner",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642874,
-          "name": "Danny Wolf",
-          "team": "BKN",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1630173,
-          "name": "Precious Achiuwa",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643411,
-          "name": "Darius Acuff Jr.",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1641778,
-          "name": "Leaky Black",
-          "team": "SAC",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1642928,
-          "name": "Dylan Cardwell",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1629631,
-          "name": "De'Andre Hunter",
-          "team": "SAC",
-          "status": "Day-To-Day",
-          "out": false
-        },
-        {
-          "id": 1642284,
-          "name": "Alex Karaban",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 203897,
-          "name": "Zach LaVine",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642367,
-          "name": "Jonathan Mogbo",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1628370,
-          "name": "Malik Monk",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1631099,
-          "name": "Keegan Murray",
-          "team": "SAC",
-          "status": "Out",
-          "out": true
-        },
-        {
-          "id": 1631342,
-          "name": "Daeqwon Plowden",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1642875,
-          "name": "Maxime Raynaud",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1627734,
-          "name": "Domantas Sabonis",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1643567,
-          "name": "Emanuel Sharp",
-          "team": "SAC",
-          "status": "Not listed",
-          "out": false
-        },
-        {
-          "id": 1627732,
-          "name": "Ben Simmons",
-          "team": "SAC",
-          "status": "Out",
-          "out": true
-        }
-      ]
-    },
     {
       "eventId": "401910232",
       "home": "NOP",
@@ -1265,7 +48,7 @@
           "id": 1643418,
           "name": "Cameron Carr",
           "team": "LAL",
-          "status": "Day-To-Day",
+          "status": "Not listed",
           "out": false
         },
         {
@@ -1314,8 +97,8 @@
           "id": 1631117,
           "name": "Walker Kessler",
           "team": "LAL",
-          "status": "Not listed",
-          "out": false
+          "status": "Out",
+          "out": true
         },
         {
           "id": 1631222,
@@ -1433,7 +216,7 @@
           "id": 1630529,
           "name": "Herbert Jones",
           "team": "NOP",
-          "status": "Not listed",
+          "status": "Day-To-Day",
           "out": false
         },
         {
@@ -1517,8 +300,8 @@
           "id": 1629627,
           "name": "Zion Williamson",
           "team": "NOP",
-          "status": "Not listed",
-          "out": false
+          "status": "Out",
+          "out": true
         }
       ]
     },
@@ -1583,8 +366,8 @@
           "id": 203501,
           "name": "Tim Hardaway Jr.",
           "team": "MIA",
-          "status": "Not listed",
-          "out": false
+          "status": "Out",
+          "out": true
         },
         {
           "id": 1642352,
@@ -1796,8 +579,8 @@
           "id": 1628384,
           "name": "OG Anunoby",
           "team": "NYK",
-          "status": "Not listed",
-          "out": false
+          "status": "Out",
+          "out": true
         },
         {
           "id": 1628969,
@@ -1810,7 +593,7 @@
           "id": 1628973,
           "name": "Jalen Brunson",
           "team": "NYK",
-          "status": "Not listed",
+          "status": "Day-To-Day",
           "out": false
         },
         {
@@ -1873,8 +656,8 @@
           "id": 1629013,
           "name": "Landry Shamet",
           "team": "NYK",
-          "status": "Not listed",
-          "out": false
+          "status": "Out",
+          "out": true
         },
         {
           "id": 1626157,
@@ -2247,7 +1030,7 @@
           "id": 1642259,
           "name": "Alex Sarr",
           "team": "WAS",
-          "status": "Not listed",
+          "status": "Day-To-Day",
           "out": false
         },
         {
@@ -2561,8 +1344,8 @@
           "id": 1629636,
           "name": "Darius Garland",
           "team": "LAC",
-          "status": "Out",
-          "out": true
+          "status": "Not listed",
+          "out": false
         },
         {
           "id": 203932,
@@ -2652,7 +1435,7 @@
           "id": 1643413,
           "name": "Keaton Wagler",
           "team": "LAC",
-          "status": "Day-To-Day",
+          "status": "Not listed",
           "out": false
         },
         {
@@ -2743,7 +1526,7 @@
           "id": 1627751,
           "name": "Jakob Poeltl",
           "team": "TOR",
-          "status": "Not listed",
+          "status": "Day-To-Day",
           "out": false
         },
         {
@@ -2872,8 +1655,8 @@
           "id": 1631157,
           "name": "Ryan Rollins",
           "team": "MIL",
-          "status": "Out",
-          "out": true
+          "status": "Day-To-Day",
+          "out": false
         },
         {
           "id": 1642504,
@@ -2928,7 +1711,7 @@
           "id": 203484,
           "name": "Kentavious Caldwell-Pope",
           "team": "PHI",
-          "status": "Not listed",
+          "status": "Day-To-Day",
           "out": false
         },
         {
@@ -2949,7 +1732,7 @@
           "id": 203954,
           "name": "Joel Embiid",
           "team": "PHI",
-          "status": "Day-To-Day",
+          "status": "Not listed",
           "out": false
         },
         {
@@ -2970,7 +1753,7 @@
           "id": 2544,
           "name": "LeBron James",
           "team": "PHI",
-          "status": "Day-To-Day",
+          "status": "Not listed",
           "out": false
         },
         {
@@ -3078,7 +1861,7 @@
           "id": 1629655,
           "name": "Daniel Gafford",
           "team": "DAL",
-          "status": "Not listed",
+          "status": "Day-To-Day",
           "out": false
         },
         {
@@ -3127,7 +1910,7 @@
           "id": 1628997,
           "name": "Caleb Martin",
           "team": "DAL",
-          "status": "Not listed",
+          "status": "Day-To-Day",
           "out": false
         },
         {
@@ -3190,7 +1973,7 @@
           "id": 201142,
           "name": "Kevin Durant",
           "team": "HOU",
-          "status": "Day-To-Day",
+          "status": "Not listed",
           "out": false
         },
         {
@@ -3267,7 +2050,7 @@
           "id": 1627832,
           "name": "Fred VanVleet",
           "team": "HOU",
-          "status": "Day-To-Day",
+          "status": "Not listed",
           "out": false
         }
       ]
@@ -3511,32 +2294,25 @@
   "rosterReconciliation": {
     "appendedPlayerIds": [],
     "heldTeams": [
-      "ATL",
-      "BKN",
       "BOS",
-      "CLE",
       "DAL",
-      "DEN",
       "DET",
       "HOU",
-      "IND",
       "LAC",
       "LAL",
       "MIA",
       "MIL",
-      "MIN",
       "NOP",
       "NYK",
       "OKC",
       "ORL",
       "PHX",
-      "SAC",
       "SAS",
       "TOR",
       "UTA",
       "WAS"
     ],
-    "sourcePath": "data/features/game_availability/6d9dd628046d44fdaf5679143d2faa7a/roster-reconciliation.json",
+    "sourcePath": "data/features/game_availability/48c46bc4bb41407a94909481afab2ec8/roster-reconciliation.json",
     "meaning": "Fresh NBA roster confirmation supplies membership only. NBA-only players retain Unknown availability and cannot become recommended props."
   }
 }
